@@ -28,6 +28,10 @@ Installation
 
 `$ ansible-galaxy install mikegleasonjr.firewall`
 
+Set `firewall_force_reload=true` as an extra variable to reapply and save
+rules for the enabled IP versions, even when their generated scripts are
+unchanged. The default is `false`.
+
 Role Variables
 --------------
 
