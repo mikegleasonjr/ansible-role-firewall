@@ -1,6 +1,7 @@
 ---
 firewall_v4_configure: true
 firewall_v6_configure: false
+firewall_force_reload: false
 
 firewall_v4_flush_rules:
   - -F
